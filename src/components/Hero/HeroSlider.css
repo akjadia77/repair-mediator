@@ -12,7 +12,7 @@
 .overlay {
     position: absolute;
     inset: 0;
-    background: rgba(0,0,0,.55);
+    background: rgba(0, 0, 0, .55);
 }
 
 .content {
@@ -30,18 +30,21 @@
     font-size: 58px;
     line-height: 1.2;
     margin-bottom: 20px;
+    animation: slideDown .8s ease;
 }
 
 .content p {
     font-size: 20px;
     margin-bottom: 35px;
     line-height: 1.8;
+    animation: slideUp 1s ease;
 }
 
 .hero-buttons {
     display: flex;
     gap: 20px;
     flex-wrap: wrap;
+    animation: fadeIn 1.3s ease;
 }
 
 .outline-btn {
@@ -66,23 +69,75 @@
     background: #ff7a00;
 }
 
-@media(max-width:768px){
+@keyframes slideDown {
 
-.content{
-    text-align:center;
-    align-items:center;
+    from {
+
+        opacity: 0;
+        transform: translateY(-40px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
 }
 
-.content h1{
-    font-size:38px;
+@keyframes slideUp {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(40px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
 }
 
-.content p{
-    font-size:17px;
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+
+    }
+
+    to {
+
+        opacity: 1;
+
+    }
+
 }
 
-.slide{
-    height:80vh;
-}
+@media(max-width:768px) {
+
+    .content {
+        text-align: center;
+        align-items: center;
+    }
+
+    .content h1 {
+        font-size: 38px;
+    }
+
+    .content p {
+        font-size: 17px;
+    }
+
+    .slide {
+        height: 80vh;
+    }
 
 }

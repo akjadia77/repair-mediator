@@ -45,7 +45,7 @@ const services = [
 
 function Services() {
   return (
-    <section id="services" className="services">
+    <section id="services" className="services" data-aos="fade-up">
       <div className="container">
 
         <div className="section-title">
